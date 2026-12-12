@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-11 06:26:39",
+    "update_time": "2026-12-12 06:24:14",
     "pboc_omo": {
         "history_7d": [
             {
@@ -150,16 +150,16 @@
         }
     ],
     "exchange_rate": {
-        "USDCNY_Onshore": 6.6796,
-        "USDCNH_Offshore": 6.6825
+        "USDCNY_Onshore": 6.6762,
+        "USDCNH_Offshore": 6.6841
     },
     "macro_metrics": {
         "china_cpi": "0.6%",
         "china_ppi": "-1.4%",
         "china_pmi": "49.4%",
         "china_m1_m2": "M2: 7.2% / M1: -1.5%",
-        "us_bond_10y": "4.93%",
-        "gold": "$3672.6 美元",
-        "oil": "$79.2 美元"
+        "us_bond_10y": "4.88%",
+        "gold": "$3743.7 美元",
+        "oil": "$77.2 美元"
     }
 }
