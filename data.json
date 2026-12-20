@@ -1,5 +1,5 @@
 {
-    "update_time": "2026-12-19 17:28:54",
+    "update_time": "2026-12-20 17:38:22",
     "pboc_omo": {
         "history_7d": [
             {
@@ -150,7 +150,7 @@
         }
     ],
     "exchange_rate": {
-        "USDCNY_Onshore": 6.695,
+        "USDCNY_Onshore": 6.7025,
         "USDCNH_Offshore": 6.7108
     },
     "macro_metrics": {
