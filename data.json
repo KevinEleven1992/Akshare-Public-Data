@@ -1,7 +1,13 @@
 {
-    "update_time": "2026-12-24 19:26:16",
+    "update_time": "2026-12-25 19:13:51",
     "pboc_omo": {
         "history_7d": [
+            {
+                "date": "2026-12-25",
+                "direction": "逆回购投放",
+                "amount": "150 亿",
+                "rate": "1.70%"
+            },
             {
                 "date": "2026-12-24",
                 "direction": "逆回购投放",
@@ -25,21 +31,9 @@
                 "direction": "逆回购投放",
                 "amount": "150 亿",
                 "rate": "1.70%"
-            },
-            {
-                "date": "2026-12-18",
-                "direction": "逆回购投放",
-                "amount": "150 亿",
-                "rate": "1.70%"
             }
         ],
         "future_14d": [
-            {
-                "date": "2026-12-25",
-                "direction": "逆回购到期",
-                "amount": "150 亿",
-                "rate": "1.70%"
-            },
             {
                 "date": "2026-12-28",
                 "direction": "逆回购到期",
@@ -90,6 +84,12 @@
             },
             {
                 "date": "2027-01-07",
+                "direction": "逆回购到期",
+                "amount": "150 亿",
+                "rate": "1.70%"
+            },
+            {
+                "date": "2027-01-08",
                 "direction": "逆回购到期",
                 "amount": "150 亿",
                 "rate": "1.70%"
@@ -150,8 +150,8 @@
         }
     ],
     "exchange_rate": {
-        "USDCNY_Onshore": 6.6693,
-        "USDCNH_Offshore": 6.6809
+        "USDCNY_Onshore": 6.6713,
+        "USDCNH_Offshore": 6.6841
     },
     "macro_metrics": {
         "china_cpi": "0.6%",
