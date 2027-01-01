@@ -1,7 +1,13 @@
 {
-    "update_time": "2026-12-31 20:26:20",
+    "update_time": "2027-01-01 20:42:05",
     "pboc_omo": {
         "history_7d": [
+            {
+                "date": "2027-01-01",
+                "direction": "逆回购投放",
+                "amount": "150 亿",
+                "rate": "1.70%"
+            },
             {
                 "date": "2026-12-31",
                 "direction": "逆回购投放",
@@ -25,21 +31,9 @@
                 "direction": "逆回购投放",
                 "amount": "150 亿",
                 "rate": "1.70%"
-            },
-            {
-                "date": "2026-12-25",
-                "direction": "逆回购投放",
-                "amount": "150 亿",
-                "rate": "1.70%"
             }
         ],
         "future_14d": [
-            {
-                "date": "2027-01-01",
-                "direction": "逆回购到期",
-                "amount": "150 亿",
-                "rate": "1.70%"
-            },
             {
                 "date": "2027-01-04",
                 "direction": "逆回购到期",
@@ -90,6 +84,12 @@
             },
             {
                 "date": "2027-01-14",
+                "direction": "逆回购到期",
+                "amount": "150 亿",
+                "rate": "1.70%"
+            },
+            {
+                "date": "2027-01-15",
                 "direction": "逆回购到期",
                 "amount": "150 亿",
                 "rate": "1.70%"
@@ -151,7 +151,7 @@
     ],
     "exchange_rate": {
         "USDCNY_Onshore": 6.6543,
-        "USDCNH_Offshore": 6.6679
+        "USDCNH_Offshore": 6.667
     },
     "macro_metrics": {
         "china_cpi": "0.6%",
@@ -159,7 +159,7 @@
         "china_pmi": "49.5%",
         "china_m1_m2": "M2: 7.2% / M1: -1.5%",
         "us_bond_10y": "5.2%",
-        "gold": "$3587.8 美元",
-        "oil": "$80.7 美元"
+        "gold": "$3588.9 美元",
+        "oil": "$80.64 美元"
     }
 }
